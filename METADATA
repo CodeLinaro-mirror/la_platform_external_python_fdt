@@ -7,10 +7,10 @@ third_party {
   identifier {
     type: "Git"
     value: "https://github.com/molejar/pyFDT"
+    version: "90186c53ee2fba25a7a515fba5debde2e07f9c08"
+    closest_version: "0.3.3"
     primary_source: true
-    version: "0.3.3"
   }
-  version: "0.3.3"
   last_upgrade_date { year: 2026 month: 1 day: 29 }
   license_type: NOTICE
 }
